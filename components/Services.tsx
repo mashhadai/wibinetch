@@ -1,6 +1,6 @@
 import React from 'react';
 import { motion } from 'framer-motion';
-import { PhoneCall, Network, Cloud, Globe, Cctv, ArrowRight, ArrowLeft, Check, Flame, ScanFace, Speaker } from 'lucide-react';
+import { PhoneCall, Network, Cloud, Globe, Camera, ArrowRight, ArrowLeft, Check, Flame, ScanFace, Speaker } from 'lucide-react';
 import { useLanguage } from '../contexts/LanguageContext';
 
 interface ServiceCardProps {
@@ -65,7 +65,7 @@ export const Services: React.FC = () => {
       image: "https://images.unsplash.com/photo-1556761175-5973dc0f32e7?q=80&w=2032&auto=format&fit=crop"
     },
     {
-      icon: <Cctv size={24} />,
+      icon: <Camera size={24} />,
       title: t('srv.cctv.title'),
       description: t('srv.cctv.desc'),
       image: "https://images.unsplash.com/photo-1557597774-9d273605dfa9?q=80&w=2070&auto=format&fit=crop"
